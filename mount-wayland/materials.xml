@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<materials>
+  <material name="gltf_embedded_82_2.png">
+    <zipper duration="2.0" max-speed-increase="10.0" fade-out-time="1.0" speed-gain="1.0" min-speed="-10000.0"/>
+  </material>
+  <material name="gltf_embedded_81.png">
+    <zipper duration="3.5" max-speed-increase="20.0" fade-out-time="3.0" speed-gain="20.0" min-speed="-10000.0"/>
+  </material>
+  <material name="gltf_embedded_16.png" below-surface="Y"/>
+  <material name="gltf_embedded_0.png" has-gravity="Y"/>
+  <material name="gltf_embedded_82.png">
+    <zipper duration="2.0" max-speed-increase="2.0" fade-out-time="1.0" speed-gain="1.0" min-speed="-10000.0"/>
+  </material>
+  <material name="gltf_embedded_4.png" high-adhesion="Y" has-gravity="Y"/>
+  <material name="gltf_embedded_6.png" has-gravity="Y"/>
+  <material name="gltf_embedded_7.png" has-gravity="Y"/>
+  <material name="gltf_embedded_9.png" high-adhesion="Y"/>
+  <material name="gltf_embedded_15.png" has-gravity="Y" high-adhesion="Y"/>
+  <material name="gltf_embedded_18.png" max-speed="0.50"/>
+</materials>

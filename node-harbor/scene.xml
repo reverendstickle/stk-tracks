@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<scene>
+  <track model="node-harbor_track.spm" x="0" y="0" z="0"/>
+  <sky-box texture="genericskybox_top.jpg genericskybox_bottom.jpg genericskybox_east.jpg genericskybox_west.jpg genericskybox_south.jpg genericskybox_north.jpg" />
+  <camera far="1000.0"/>
+  <checks>
+    <check-lap kind="lap" same-group="0 4" other-ids="5" />
+    <check-line kind="activate" other-ids="2" p1="28.86 4.42 144.57" p2="58.99 4.34 111.18"
+                same-group="1"/>
+    <check-line kind="activate" other-ids="0 4" p1="-81.81 -61.46 -149.44" p2="-40.97 -61.77 -182.97"
+                same-group="2"/>
+    <check-line kind="activate" other-ids="1" p1="-187.82 -61.70 8.60" p2="-218.85 -61.70 95.06"
+                same-group="3 6 7"/>
+    <check-line kind="lap" other-ids="5" p1="-151.89 -61.77 -189.60" p2="-148.73 -61.77 -149.40"
+                same-group="0 4"/>
+    <check-line kind="activate" other-ids="3 6 7" p1="-152.76 -61.77 -189.60" p2="-149.60 -61.77 -149.40"
+                same-group="5"/>
+    <check-line kind="activate" other-ids="1" p1="-233.22 -55.27 44.57" p2="-242.70 -55.27 65.36"
+                same-group="3 6 7"/>
+    <check-line kind="activate" other-ids="1" p1="-199.59 -61.75 -60.19" p2="-222.41 -61.76 -61.36"
+                same-group="3 6 7"/>
+  </checks>
+  <item id="Gift.Downhill.001" x="122.13" y="4.12" z="54.25" h="40.84" />
+  <item id="Gift.Downhill.002" x="120.18" y="4.13" z="56.68" h="40.84" />
+  <item id="Gift.Downhill.003" x="118.24" y="4.14" z="58.96" h="40.84" />
+  <item id="Gift.Downhill.004" x="116.27" y="4.17" z="61.24" h="40.84" />
+  <item id="Gift.Downhill.005" x="114.35" y="4.17" z="63.47" h="40.84" />
+  <item id="Gift.Wall.001" x="129.25" y="8.91" z="45.54" drop="false" />
+  <item id="Gift.Wall.002" x="129.24" y="11.00" z="45.53" drop="false" />
+  <item id="Gift.Uphill.001" x="-123.86" y="-45.16" z="-17.94" h="-55.53" />
+  <item id="Gift.Uphill.002" x="-125.50" y="-45.04" z="-18.99" h="-55.53" />
+  <item id="Gift.Uphill.003" x="-127.13" y="-44.92" z="-20.03" h="-55.53" />
+  <item id="Gift.Uphill.004" x="-128.70" y="-44.80" z="-21.07" h="-55.53" />
+  <item id="Gift.Uphill.005" x="-130.32" y="-44.68" z="-22.11" h="-55.53" />
+  <item id="Gift.UphillAlternate.001" x="-136.44" y="-42.24" z="-26.17" h="-55.53" />
+  <item id="Gift.Bridge.001" x="-248.83" y="-61.77" z="-70.80" />
+  <item id="Gift.Bridge.002" x="-246.77" y="-61.77" z="-70.79" />
+  <item id="Gift.Bridge.003" x="-244.70" y="-61.77" z="-70.76" />
+  <item id="Gift.Bridge.004" x="-242.63" y="-61.77" z="-70.75" />
+  <item id="Gift.Bridge.005" x="-240.57" y="-61.77" z="-70.75" />
+  <small-nitro id="Nitro.Downhill.001" x="12.36" y="-36.34" z="-11.45" />
+  <small-nitro id="Nitro.Downhill.002" x="33.92" y="-25.60" z="8.46" />
+  <small-nitro id="Nitro.Downhill.003" x="55.80" y="-14.81" z="28.18" />
+  <small-nitro id="Nitro.Downhill.004" x="77.88" y="-4.23" z="47.71" />
+  <small-nitro id="Nitro.Wall.004" x="167.16" y="21.46" z="105.59" drop="false" />
+  <small-nitro id="Nitro.Wall.005" x="167.14" y="15.84" z="105.59" drop="false" />
+  <small-nitro id="Nitro.Wall.006" x="167.14" y="9.86" z="105.59" drop="false" />
+  <small-nitro id="Nitro.Wall.001" x="79.36" y="21.54" z="171.86" drop="false" />
+  <small-nitro id="Nitro.Wall.002" x="79.33" y="15.74" z="171.84" drop="false" />
+  <small-nitro id="Nitro.Wall.003" x="79.28" y="9.85" z="171.80" drop="false" />
+  <small-nitro id="Nitro.Bottom.001" x="-58.16" y="-61.77" z="-116.53" h="38.26" />
+  <small-nitro id="Nitro.Bottom.002" x="-61.34" y="-61.77" z="-112.58" h="38.26" />
+  <small-nitro id="Nitro.Bottom.003" x="-64.49" y="-61.77" z="-108.64" h="38.26" />
+  <small-nitro id="Nitro.Bottom.004" x="-67.64" y="-61.76" z="-104.72" h="38.26" />
+  <big-nitro id="Nitro.Bottom.005" x="-70.80" y="-61.77" z="-100.77" h="38.26" />
+  <small-nitro id="Nitro.Canopy.001" x="-219.14" y="-53.77" z="65.59" drop="false" />
+  <small-nitro id="Nitro.Canopy.002" x="-219.14" y="-53.77" z="61.59" drop="false" />
+  <small-nitro id="Nitro.Canopy.003" x="-219.14" y="-53.77" z="57.59" drop="false" />
+  <small-nitro id="Nitro.Top.001" x="-111.75" y="-21.85" z="39.61" />
+  <small-nitro id="Nitro.Top.002" x="-114.58" y="-20.25" z="48.18" />
+  <small-nitro id="Nitro.Top.003" x="-116.28" y="-18.52" z="58.31" />
+  <small-nitro id="Nitro.Top.004" x="-114.81" y="-17.22" z="68.07" />
+  <small-nitro id="Nitro.Top.005" x="-106.70" y="-23.42" z="32.10" />
+  <item id="Egg.AlternateStart" x="-156.42" y="-61.88" z="-157.09" />
+  <default-start karts-per-row     ="3"
+                 forwards-distance ="1.50"
+                 sidewards-distance="1.80"
+                 upwards-distance  ="1.10"/>
+</scene>

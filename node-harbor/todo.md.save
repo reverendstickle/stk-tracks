@@ -1,0 +1,8 @@
+# TODO
+* Create smartflip.py script that checks for flipped quads and flips them accordingly instead of mindlessly flipping.
+* Then remove unneeded flip.py functionality
+* Add alternate driveline on wall, and end, and at start line
+* Remove bumps to make zippers less unpredictable
+* Add rescue planes conservatively so as not to break egg hunt
+* Scale down bumps on wall
+* Fix lap counting

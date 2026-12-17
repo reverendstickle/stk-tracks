@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<materials>
+  <material name="gravity.png" has-gravity="Y" shader="alphablend"/>
+  <material name="stk.png" has-gravity="Y" shader="alphablend"/>
+  <material name="Material__332_80_emissive.png" has-gravity="Y"/>
+  <material name="Material__332_34_baseColor.copy.png" ignore="Y"/>
+  <material name="gravity.copy.png" collision-detect="Y" collision-reaction="reset" shader="alphablend"/>
+  <material name="sea.jpg" collision-detect="Y" collision-reaction="reset"/>
+  <material name="Material__332_24_baseColor.png" has-gravity="Y"/>
+  <material name="Material__332_27_baseColor.png" has-gravity="Y"/>
+  <material name="Material__332_29_baseColor.png" has-gravity="Y"/>
+  <material name="Material__332_32_baseColor.png" max-speed="0.30"/>
+  <material name="Material__332_43_baseColor.png" has-gravity="Y"/>
+  <material name="Material__332_46_baseColor.png" has-gravity="Y"/>
+  <material name="Material__332_50_emissive.png">
+    <zipper duration="3.5" max-speed-increase="15.0" fade-out-time="3.0" speed-gain="5.5" min-speed="-10000.0"/>
+  </material>
+  <material name="Material__332_52_baseColor.png" has-gravity="Y"/>
+  <material name="Material__332_60_baseColor.png" has-gravity="Y"/>
+  <material name="Material__332_61_emissive.png" has-gravity="Y"/>
+  <material name="Material__332_63_emissive.png" ignore="Y" shader="alphablend"/>
+  <material name="Material__332_64_baseColor.png" ignore="Y"/>
+  <material name="Material__332_65_emissive.png" has-gravity="Y"/>
+  <material name="Material__332_71_baseColor.png" has-gravity="Y"/>
+  <material name="Material__332_72_baseColor.png" has-gravity="Y"/>
+  <material name="Material__332_73_baseColor.png" has-gravity="Y"/>
+  <material name="Material__332_74_baseColor.png" max-speed="0.30"/>
+  <material name="Material__332_79_baseColor.png" has-gravity="Y"/>
+  <material name="Material__332_12_baseColor.png">
+    <zipper duration="3.0" max-speed-increase="15.0" fade-out-time="3.0" speed-gain="5.5" min-speed="-10000.0"/>
+  </material>
+</materials>

@@ -1,0 +1,23 @@
+<?xml version="1.0"?> encoding="utf-8"?>
+<graph>
+  <!-- First define all nodes of the graph, and what quads they represent -->
+  <node-list from-quad="0" to-quad="372"/>  <!-- map each quad to a node  -->
+  <!-- Define the main loop -->
+  <edge-loop from="0" to="241"/>
+  <!-- Shortcut Driveline.Alternate.Jump -->
+  <edge from="21" to="242"/>
+  <edge-line from="242" to="253"/>
+  <edge from="253" to="45"/>
+  <!-- Shortcut Driveline.Alternate.Canopy -->
+  <edge from="46" to="254"/>
+  <edge-line from="254" to="289"/>
+  <edge from="289" to="78"/>
+  <!-- Shortcut Driveline.Alternate.Road -->
+  <edge from="84" to="290"/>
+  <edge-line from="290" to="345"/>
+  <edge from="345" to="145"/>
+  <!-- Shortcut Driveline.Alternate.End -->
+  <edge from="210" to="346"/>
+  <edge-line from="346" to="372"/>
+  <edge from="372" to="230"/>
+</graph>

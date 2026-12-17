@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<track  name           = "Mount Wayland"
+        version        = "7"
+        groups         = "Add-Ons"
+        designer       = "ReverendStickle"
+        music          = "mount_wario.music"
+        screenshot     = "screenshot.png"
+        smooth-normals = "false"
+        default-number-of-laps = "1"
+        reverse        = "N"
+        is-during-day  = "Y"
+        shadows        = "Y"
+>
+</track>
